@@ -1,0 +1,15 @@
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\bin\Debug\CatYears.exe.config
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\bin\Debug\CatYears.exe
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\bin\Debug\CatYears.pdb
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.csproj.AssemblyReference.cache
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\MainWindow.g.cs
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\App.g.cs
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears_MarkupCompile.cache
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears_MarkupCompile.lref
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\MainWindow.baml
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.g.resources
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.Properties.Resources.resources
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.csproj.GenerateResource.cache
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.csproj.CoreCompileInputs.cache
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.exe
+C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\obj\Debug\CatYears.pdb

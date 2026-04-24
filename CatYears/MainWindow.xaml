@@ -1,0 +1,16 @@
+﻿<Window x:Class="CatYears.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CatYears"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="450">
+    <StackPanel TextBlock.FontSize="25">
+        <Label > How old is your cat?(Years)</Label>
+        <TextBox x:Name="catHumanYears"></TextBox>
+        <Button x:Name="Button_catYears" Click="Button_catYears_Click" Width="200">Calculate</Button>
+        <TextBlock x:Name="resultText"></TextBlock>
+        <Image x:Name="catImage" Visibility="Hidden" Width="200" Height="200" Source="C:\Users\Bancada-4\Documents\augusto\csharp-WPF-course\CatYears\CatYears\images\adult-cat-image.png" />
+    </StackPanel>
+</Window>
